@@ -1,0 +1,6 @@
+{
+  "name": "ApexCommerce",
+  "description": "Production-style Java 21 and Spring Boot e-commerce backend with PostgreSQL, Redis, JWT security, and React TypeScript admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

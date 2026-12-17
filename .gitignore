@@ -1,0 +1,11 @@
+node_modules/
+build/
+backend/target/
+dist/
+coverage/
+.DS_Store
+*.log
+.preview-data/
+.env*
+!.env.example
+!backend/.env.example

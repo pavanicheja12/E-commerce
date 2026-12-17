@@ -1,0 +1,26 @@
+spring:
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration
+      - org.springframework.boot.autoconfigure.orm.jpa.HibernateJpaAutoConfiguration
+      - org.springframework.boot.autoconfigure.flyway.FlywayAutoConfiguration
+      - org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration
+      - org.springframework.boot.autoconfigure.data.redis.RedisRepositoriesAutoConfiguration
+
+app:
+  jpa:
+    auditing-enabled: false
+  jwt:
+    secret: test-only-32-byte-secret-key-for-unit-tests
+    access-expiration-ms: 900000
+    refresh-expiration-ms: 604800000
+  cors:
+    allowed-origins: http://localhost:3000
+  inventory:
+    reservation-ttl-minutes: 15
+    default-low-stock-threshold: 10
+  payment:
+    provider: RAZORPAY
+    key-id: test_key
+    key-secret: test_secret
+    webhook-secret: test_webhook_secret
